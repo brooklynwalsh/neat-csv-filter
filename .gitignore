@@ -1,0 +1,13 @@
+# brooklynwalsh local ignores (fcd49b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
+.coverage
+.ruff_cache/
